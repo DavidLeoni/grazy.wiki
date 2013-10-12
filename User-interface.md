@@ -1,6 +1,6 @@
 User interface is handled by Stovis module.
 
-## Toolkit
+### Toolkit
 
 Currently using [D3.js](d3js.org), which is based on SVG.
 
