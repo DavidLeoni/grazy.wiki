@@ -1,1 +1,1 @@
-Welcome to the StoCAS wiki! I'm currently in planning/prototypeing stage, so see the [Readme](https://github.com/DavidLeoni/StoCAS) or the wiki [pages](https://github.com/DavidLeoni/StoCAS/wiki/_pages) list for more info.
+Welcome to the StoCAS wiki! I'm currently in planning/prototyping stage, so see the [Readme](https://github.com/DavidLeoni/StoCAS) or the sidebar to the right for more info.
