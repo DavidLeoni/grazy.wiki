@@ -1,12 +1,8 @@
-User interface is handled by Stovis module.
+User interface is handled by _Stovis_ module.
 
 ### Toolkit
 
-Currently using [D3.js](d3js.org), which is based on SVG.
+Stovis uses [Turbulenz](https://turbulenz.com/), a game engine entirely written in Typescript, a typed superset of Javascript promoted by Microsoft. The compiler is open source.
 
-#### Encapsulation
+Previosuly we used [D3.js](d3js.org), a javascript infoviz library based on SVG. D3 is quite low level and if you want to display networks you even have to draw the arrows with svg logo style language. After asking ourselves if D3 was really offering us some help we thought we needed interactive visualization of massive datasets, physics based layouts and some graphics eye candy, maybe even in 3d. In other words, we needed a game engine such as Turbulenz ;-)
 
-
-Mmm how to do reusable components in SVG? I see there will be some support for web components in [SVG 2](https://svgwg.org/svg2-draft/struct.html#UseElement)
-
-In the w3c Candidate recommendation for  CSS3 inheritance they mention the ['all' property](http://www.w3.org/TR/css-cascade-3/#all-shorthand) to reset css values
