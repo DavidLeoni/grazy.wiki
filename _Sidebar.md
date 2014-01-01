@@ -1,5 +1,7 @@
 __StoCAS - Developers__
   * [[Home]]
+  * [[Architecture]]
   * [[User interface]]
-  * [[Testing]]
   * [[Random notes]]
+  * [[Testing]]
+  
