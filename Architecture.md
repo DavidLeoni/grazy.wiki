@@ -14,4 +14,4 @@ Physics in Turbulenz is implemented as a rewrite of [Box2d](http://box2d.org/) a
 
 ### Development environment
 
-Since we want a smooth development experience we develop in Visual Studio Web Express with Typescript plugin, as right now seems to be the most stable IDE for Typescript. An Eclipse plugin for Typescript](https://github.com/palantir/eclipse-typescript) is being developed, though. Sooner or later we will switch to it. Currently project structure is a bit of a Frankestein because we're experimenting with various build systems.
+Since we want a smooth development experience we develop in Visual Studio Web Express with Typescript plugin, as right now seems to be the most stable IDE for Typescript. An [Eclipse plugin for Typescript](https://github.com/palantir/eclipse-typescript) is being developed, though. Sooner or later we will switch to it. Currently project structure is a bit of a Frankestein because we're experimenting with various build systems.
