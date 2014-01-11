@@ -1,4 +1,4 @@
-For now the project runs entirely in the browser.
+For now the project runs entirely in the browser. Some configuration of mime types in the web server is needed to properly serve some files. 
 
 ### Language
 
@@ -8,6 +8,10 @@ StoCAS is written in [Typescript](http://www.typescriptlang.org/) version [0.9.1
 
 Stovis uses [Turbulenz 0.27.0](https://turbulenz.com/), a game engine written entirely in Typescript.
 
-Previosuly we used [D3.js](d3js.org), a javascript infoviz library based on SVG. D3 is quite low level and if you want to display networks you even have to draw the arrows with svg logo style language. After asking ourselves if D3 was really offering us some help we thought we needed interactive visualization of massive datasets, physics based layouts and some graphics eye candy, maybe even in 3d. In other words, we needed a game engine such as Turbulenz ;-)
+Previosuly we used [D3.js](d3js.org), a javascript infoviz library based on SVG. D3 is quite low level and if you want to display networks you even have to draw the arrows with svg logo style language. We thought we needed interactive visualization of massive datasets, physics based layouts and some graphics eye candy, maybe even in 3d. In other words, we needed a game engine such as Turbulenz ;-)
 
 Physics in Turbulenz is implemented as a rewrite of [Box2d](http://box2d.org/) and [Bullet](http://bulletphysics.org/wordpress/) libraries in Typescript language. The rewrite was made in such a way to consider the peculiarities of the browser environment.
+
+### Development environment
+
+Since we want a smooth development experience we develop in Visual Studio Web Express with Typescript plugin, as right now seems to be the most stable IDE for Typescript. An Eclipse plugin for Typescript](https://github.com/palantir/eclipse-typescript) is being developed, though. Sooner or later we will switch to it. Currently project structure is a bit of a Frankestein because we're experimenting with various build systems.
