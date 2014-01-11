@@ -3,5 +3,3 @@ __StoCAS - Developers__
   * [[Architecture]]
   * [[User interface]]
   * [[Random notes]]
-  * [[Testing]]
-  
