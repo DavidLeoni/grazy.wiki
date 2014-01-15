@@ -10,7 +10,7 @@ Stovis uses [Turbulenz 0.27.0](https://turbulenz.com/), a game engine written en
 
 Previosuly we used [D3.js](d3js.org), a javascript infoviz library based on SVG. D3 is quite low level and if you want to display networks you even have to draw the arrows with svg logo style language. We thought we needed interactive visualization of massive datasets, physics based layouts and some graphics eye candy, maybe even in 3d. In other words, we needed a game engine such as Turbulenz ;-)
 
-Physics in Turbulenz is implemented as a rewrite of [Box2d](http://box2d.org/) and [Bullet](http://bulletphysics.org/wordpress/) libraries in Typescript language. The rewrite was made in such a way to consider the peculiarities of the browser environment.
+Physics in Turbulenz was written from scratch both for 2D physics and 3d physics to consider the peculiarities of the browser environment. 3d physics emulates API of Bullet library, although it is not a rewrite of Bullet. More info can be found in this [intern report interview](http://news.turbulenz.com/post/36211497845/intern-report-2d-and-3d-javascript-physics-added-to).
 
 ### Development environment
 
