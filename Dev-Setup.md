@@ -13,7 +13,9 @@ This setup worked for me, hopefully can also work for you. I list here exactly a
 
 3. Install [Eclipse Kepler Standard 4.3.2](https://www.eclipse.org/downloads/packages/eclipse-standard-432/keplersr2)
 4. Add to Eclipse the nodeclipse update site, following [option B of the nodeclipse installation instructions] 
-(http://www.nodeclipse.org/updates/#update-site). You will be asked what to install, make sure to install the _TypEcs_ plugin for Typescript support. Note that the other available plugin for TypeScript support by _Palantir_ can't work with StoCAS [due to this bug](https://github.com/palantir/eclipse-typescript/issues/48). Personally I also installed the following packages so to have a minimally working environment:
+(http://www.nodeclipse.org/updates/#update-site). You will be asked what to install, make sure to install the _TypEcs_ plugin for Typescript support. Note that the other available plugin for TypeScript support by _Palantir_ can't work with StoCAS [due to this bug](https://github.com/palantir/eclipse-typescript/issues/48). 
+
+    Personally I also installed the following packages so to have a minimally working environment:
 
     [[img/eclipse-installed-sw.png|width=500px |align=center]]
 
