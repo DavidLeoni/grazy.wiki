@@ -1,4 +1,3 @@
-
 This setup worked for me, hopefully can also work for you. I list here exactly all the program versions I used so to minimize versioning problems. Also, as a general rule, I kept the dev environment minimal to avoid conflicts and bugs.
 
 ### Development environment
@@ -6,24 +5,25 @@ This setup worked for me, hopefully can also work for you. I list here exactly a
 1. Go to [nodeclipse installation instructions](http://www.nodeclipse.org/updates/), and follow _Prerequisites_ points 1,2 and 3.
 2. Install typescript:
 
-```
-npm install -g typescript
-```
+    ```
+    npm install -g typescript
+    ```
 
-We use Typescript 1.0.1  
+    We use Typescript 1.0.1  
 
 3. Install eclipse [Kepler Standard 4.3.2](https://www.eclipse.org/downloads/packages/eclipse-standard-432/keplersr2)
-4. Add to Eclipse the nodeclipse update site, following [option B of the nodeclipse installation instructions](http://www.nodeclipse.org/updates/#update-site) 
+4. Add to Eclipse the nodeclipse update site, following [option B of the nodeclipse installation instructions] 
+(http://www.nodeclipse.org/updates/#update-site). You will be asked what to install, make sure to installe the TypEcs plugin for Typescript support. Personally I also installed the following packages so to have a minimally working environment:
 
-Personally I installed the following packages so to have a minimally working environment:
+    [[img/eclipse-installed-sw.png|width=500px |align=center]]
 
-[[img/eclipse-installed-sw.png|width=500px |align=center]]
+    todo find HTML handling package
 
 5. Install _http-server_ module globally in Node: 
 
-```
-npm install -g http-server
-```
+    ```
+    npm install -g http-server
+    ```
 
 ### Cloning and running
 
