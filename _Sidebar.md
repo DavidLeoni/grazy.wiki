@@ -1,6 +1,6 @@
 __StoCAS - Developers__
   * [[Home]]
   * [[Architecture]]
-  * [[Installation]]
-  * [[User interface]]
-  * [[Random notes]]
+  * [[Dev Setup]]
+  * [[User Interface]]
+  * [[Random Notes]]
