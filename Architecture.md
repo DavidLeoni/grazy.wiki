@@ -6,7 +6,7 @@ StoCAS is written in [Typescript](http://www.typescriptlang.org/) version [1.0.1
 
 ### Graphics and Physics 
 
-Stovis uses [Turbulenz 0.27.0](https://turbulenz.com/), a game engine written entirely in Typescript.
+Our graphics library Stovis uses [Turbulenz 0.27.0](https://turbulenz.com/), a game engine written entirely in Typescript.
 
 Previosuly we used [D3.js](d3js.org), a javascript infoviz library based on SVG. D3 is quite low level and if you want to display networks you even have to draw the arrows with svg logo style language. We thought we needed interactive visualization of massive datasets, physics based layouts and some graphics eye candy, maybe even in 3d. In other words, we needed a game engine such as Turbulenz ;-)
 
@@ -16,4 +16,7 @@ Physics in Turbulenz was written from scratch both for 2D physics and 3d physics
 
 We develop in Eclipse Kepler 4.3.2 in the [nodeclipse.org](nodeclipse.org) flavor with the [Palantir Typescript 1.0.1 extension](https://github.com/palantir/eclipse-typescript) for Typescript. Server is run with Node.js, with the [http-server 0.6.1](https://www.npmjs.org/package/http-server) module, although in the future we might write our own module for the server. For setup instructions, have a look at [[Dev Setup]] page.
 
+### Modules and Build System
+
+Dealing with modules in Javascript is not exactly pleasant, the fact we use Typescript doesn't exactly simplify things. So for now we keep things simple and don't use any build system nor package things into Javascript CommonJS/RequireJS modules. We limit ourselves to Ecmascript 6 modules offered by Typescript and manually update libraries. They are singularly loaded from webpages.
 
