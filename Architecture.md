@@ -2,7 +2,7 @@ For now the project runs entirely in the browser.
 
 ### Language
 
-StoCAS is written in [Typescript](http://www.typescriptlang.org/) version [1.0.1](https://github.com/DavidLeoni/StoCAS/wiki/docs/TypeScript-Language-Specification-1.0.pdf), a typed superset of Javascript. Typescript implements [EcmaScript 6 features](http://kangax.github.io/es5-compat-table/es6/) plus  adds a type system, the only thing that ES6 notably lacks. The typesystem is powerful enough to fully model complex libraries such as JQuery. The Typescript compiler runs natively on Node.js and compiles to readable Javascript. I forgot to mention Typescript is promoted by Microsoft - they truly got something right this time.
+StoCAS is written in [Typescript](http://www.typescriptlang.org/) version [1.0.1](https://github.com/DavidLeoni/StoCAS/wiki/docs/TypeScript-Language-Specification-1.0.pdf), a typed superset of Javascript. Typescript implements [EcmaScript 6 features](http://kangax.github.io/es5-compat-table/es6/) plus  adds a type system, the only thing that ES6 notably lacks. The typesystem is powerful enough to fully model complex libraries such as JQuery. The Typescript compiler runs natively on Node.js and compiles to readable Javascript. We forgot to mention Typescript is promoted by Microsoft - they truly got something right this time.
 
 ### Graphics and Physics 
 
