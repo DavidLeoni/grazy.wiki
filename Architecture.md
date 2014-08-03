@@ -2,7 +2,7 @@ For now the project runs entirely in the browser.
 
 [Language](Architecture#language)
 
-[Deploy](Architecture#graphics-and-physics)
+[Graphics and physics](Architecture#graphics-and-physics)
 
 [Project structure](Architecture#development-environment)
 
