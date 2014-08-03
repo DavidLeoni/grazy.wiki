@@ -1,5 +1,13 @@
 For now the project runs entirely in the browser. 
 
+[Language](Architecture#language)
+
+[Deploy](Architecture#graphics-and-physics)
+
+[Project structure](Architecture#development-environment)
+
+[Build System](Architecture#build-system)
+
 ### Language
 
 StoCAS is written in [Typescript](http://www.typescriptlang.org/) version [1.0.1](https://github.com/DavidLeoni/StoCAS/wiki/docs/TypeScript-Language-Specification-1.0.pdf), a typed superset of Javascript. Typescript implements [EcmaScript 6 features](http://kangax.github.io/es5-compat-table/es6/) plus  adds a type system, the only thing that ES6 notably lacks. The typesystem is powerful enough to fully model complex libraries such as JQuery. The Typescript compiler runs natively on Node.js and compiles to readable Javascript. We forgot to mention Typescript is promoted by Microsoft - they truly got something right this time.
@@ -16,7 +24,7 @@ Physics in Turbulenz was written from scratch both for 2D physics and 3d physics
 
 We develop in Eclipse Kepler 4.3.2 in the [nodeclipse.org](nodeclipse.org) flavor with the [Palantir Typescript 1.0.1 extension](https://github.com/palantir/eclipse-typescript) for Typescript. Server is run with Node.js, with the [http-server 0.6.1](https://www.npmjs.org/package/http-server) module, although in the future we might write our own module for the server. For setup instructions, have a look at [[Dev Setup]] page.
 
-### Modules and Build System
+### Build System
 
 Dealing with modules in Javascript is not exactly pleasant, the fact we use Typescript doesn't exactly simplify things. So for now we keep things simple and don't use any build system nor package things into Javascript CommonJS/RequireJS modules. We limit ourselves to Ecmascript 6 modules offered by Typescript and manually update libraries. They are singularly loaded from webpages.
 
