@@ -1,4 +1,4 @@
-This setup worked for me, hopefully can also work for you. I list here exactly all the program versions I used so to minimize versioning problems. Also, as a general rule, I kept the dev environment minimal to avoid conflicts and bugs.
+This setup worked for us, hopefully can also work for you. We list here exactly all the program versions we used so to minimize versioning problems. Also, as a general rule, we kept the dev environment minimal to avoid conflicts and bugs.
 
 ### Development environment
 
@@ -13,7 +13,7 @@ This setup worked for me, hopefully can also work for you. I list here exactly a
 
 3. Install [Eclipse Kepler Standard 4.3.2](https://www.eclipse.org/downloads/packages/eclipse-standard-432/keplersr2)
 4. Add to Eclipse the nodeclipse update site, following [option B of the nodeclipse installation instructions] 
-(http://www.nodeclipse.org/updates/#update-site). You will be asked what to install, make sure to install the _TypEcs_ plugin for Typescript support. Note that the other available plugin for TypeScript support by _Palantir_ can't work with StoCAS [due to this bug](https://github.com/palantir/eclipse-typescript/issues/48). 
+(http://www.nodeclipse.org/updates/#update-site). You will be asked what to install, make sure to install the _Palantir Typescript_ plugin for Typescript support. We also tried _TypeEcs 1.5_, the other available plugin for TypeScript support but it had performance issues and other bugs. 
 
     Personally I also installed the following packages so to have a minimally working environment:
 
@@ -45,5 +45,5 @@ cd stocas
 http-server -p 8000
 ```
 
-Now open the browser (we only support latest Chrome and Firefox) and go to [http://localhost:8000/stodev/](http://localhost:8000/stodev/), some uninteresting test page should appear. Admittely , it was not worth the effort, but we must start from somewhere...
+Now open the browser (we only support latest Chrome and Firefox) and go to [http://localhost:8000/stodev/home.html](http://localhost:8000/stodev/home.html), some uninteresting test page should appear. Admittely , it was not worth the effort, but we must start from somewhere...
 
