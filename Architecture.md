@@ -2,7 +2,7 @@ For now the project runs entirely in the browser.
 
 ### Language
 
-StoCAS is written in [Typescript](http://www.typescriptlang.org/) version [1.0.1](https://github.com/DavidLeoni/StoCAS/wiki/docs/TypeScript-Language-Specification-0.9.1.pdf), a typed superset of Javascript. It implements [EcmaScript 6 features](http://kangax.github.io/es5-compat-table/es6/) plus it adds a type system, the only thing that ES6 notably lacks. The Typescript compiler compiles to regular Javascript. The compiler is written in Javascript and runs natively on Node.js. I forgot to mention Typescript is promoted by Microsoft - they truly got something right this time.
+StoCAS is written in [Typescript](http://www.typescriptlang.org/) version [1.0.1](https://github.com/DavidLeoni/StoCAS/wiki/docs/TypeScript-Language-Specification-1.0.pdf), a typed superset of Javascript. Typescript implements [EcmaScript 6 features](http://kangax.github.io/es5-compat-table/es6/) plus  adds a type system, the only thing that ES6 notably lacks. The typesystem is powerful enough to fully model complex libraries such as JQuery. The Typescript compiler runs natively on Node.js and compiles to readable Javascript. I forgot to mention Typescript is promoted by Microsoft - they truly got something right this time.
 
 ### Graphics and Physics 
 
@@ -14,7 +14,6 @@ Physics in Turbulenz was written from scratch both for 2D physics and 3d physics
 
 ### Development environment
 
-We develop in Eclipse Kepler 4.3.2 in the [nodeclipse.org](nodeclipse.org) flavor with the [TypEcs 1.5 extension](typecsdev.com) for Typescript. Server is run with Node.js, with the [http-server 0.6.1](https://www.npmjs.org/package/http-server) module, although in the future we might write our own module for the server.
-
+We develop in Eclipse Kepler 4.3.2 in the [nodeclipse.org](nodeclipse.org) flavor with the [Palantir Typescript 1.0.1 extension](https://github.com/palantir/eclipse-typescript) for Typescript. Server is run with Node.js, with the [http-server 0.6.1](https://www.npmjs.org/package/http-server) module, although in the future we might write our own module for the server. For setup instructions, have a look at [[Dev Setup]] page.
 
 
