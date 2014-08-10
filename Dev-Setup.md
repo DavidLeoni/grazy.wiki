@@ -47,11 +47,11 @@ http-server -p 8000
 
 Now open the browser (we only support latest Chrome and Firefox) and go to one of the following pages:
 
-stodev test layouts:
+Stodev test layouts:
 
 [http://localhost:8000/stodev/home.html](http://localhost:8000/stodev/home.html)
 
-stolang tests:
+Stolang tests:
 
 [http://localhost:8000/stodev/stolang-tests.html](http://localhost:8000/stodev/stolang-tests.html)
 
