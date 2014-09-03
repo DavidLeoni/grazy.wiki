@@ -26,7 +26,7 @@ We develop in Eclipse Kepler 4.3.2 in the [nodeclipse.org](nodeclipse.org) flavo
 
 ### Project Structure
 
-Dealing with modules in Javascript is not exactly pleasant, the fact we use Typescript doesn't exactly simplify things. So for now we keep things simple and don't use any build system nor package things into Javascript CommonJS/RequireJS modules. We limit ourselves to Ecmascript 6 modules offered by Typescript and manually update third party libraries. Js files are singularly loaded from webpages. 
+Dealing with modules in Javascript is not exactly pleasant, the fact we use Typescript doesn't simplify things, either. So for now we keep things simple and don't use any build system nor package things into Javascript CommonJS/RequireJS modules. We limit ourselves to Ecmascript 6 modules offered by Typescript and manually update third party libraries. Js files are singularly loaded from webpages. 
 
 There is only one Eclipse project, subdivided in several libraries each staying in its own folder. Output for all libraries goes to _/js_ directory in the root folder. Folder structure may seem weird, but we have to take into account the limits of Palantir Typescript plugin for Eclipse which (so far) doesn't handle multiple projects, not to mention bugs that can severely limit setting up the desired configurations.
 
