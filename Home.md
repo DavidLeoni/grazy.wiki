@@ -1,1 +1,1 @@
-Welcome to the StoCAS wiki! I'm currently in planning/prototyping stage, so see the [Readme](https://github.com/DavidLeoni/StoCAS) or the sidebar to the right for more info.
+Welcome to the Grazy wiki! We're currently in planning/prototyping stage, so see the [Readme](https://github.com/DavidLeoni/Grazy) or the sidebar to the right for more info.

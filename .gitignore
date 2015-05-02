@@ -5,6 +5,10 @@
 .com.apple.timemachine.supported
 .import-temp/
 
+# stocas specific
+
+/private/
+
 
 /* VS (lot of stuff) */
 
@@ -143,6 +147,4 @@ UpgradeLog*.htm
 App_Data/*.mdf
 App_Data/*.ldf
 
-# stocas specific
 
-/private/

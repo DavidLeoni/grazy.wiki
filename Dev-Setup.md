@@ -1,27 +1,10 @@
-This setup worked for us, hopefully can also work for you. We list here exactly all the program versions we used so to minimize versioning problems. Also, as a general rule, we kept the dev environment minimal to avoid conflicts and bugs.
+We list here exactly all the program versions we used so to minimize versioning problems. Also, as a general rule, we kept the dev environment minimal to avoid conflicts and bugs.
 
 ### Development environment
 
-1. Go to [nodeclipse installation instructions](http://www.nodeclipse.org/updates/), and follow _Prerequisites_ points 1,2 and 3.
-2. Install typescript:
+Todo 
 
-    ```
-    npm install -g typescript
-    ```
-
-    We use Typescript 1.0.1  
-
-3. Install [Eclipse Kepler Standard 4.3.2](https://www.eclipse.org/downloads/packages/eclipse-standard-432/keplersr2)
-4. Add to Eclipse the nodeclipse update site, following [option B of the nodeclipse installation instructions] 
-(http://www.nodeclipse.org/updates/#update-site). You will be asked what to install, make sure to install the _Palantir Typescript_ plugin for Typescript support. We also tried _TypeEcs 1.5_, the other available plugin for TypeScript support but it had performance issues and other bugs. 
-
-    Personally I also installed the following packages so to have a minimally working environment:
-
-    [[img/eclipse-installed-sw.png|width=500px |align=center]]
-
-    todo find HTML handling package
-
-5. Install _http-server_ module globally in Node: 
+- Install _http-server_ module globally in Node:
 
     ```
     npm install -g http-server
@@ -29,21 +12,47 @@ This setup worked for us, hopefully can also work for you. We list here exactly 
 
 ### Cloning and running
 
-Clone t-he repository:
+Clone the repository:
 
 ```
-git clone https://github.com/DavidLeoni/stocas.git
+git clone https://github.com/DavidLeoni/grazy.git
 
 ```
 
-Time to see if something is working! 
-
+Time to see if something is working!
 
 ```
-cd stocas 
+cd grazy
+```
+
+Some magic command that might acutally compile something:
+```
+npm install
+```
+
+Compile to `js` folder (will use the [tsconfig.json](../../blob/master/tsconfig.json) file:
+```
+tsc
+```
+
+compile to `js` folder & watch:
+```
+grunt
+```
+
+Run the webserver:
+```
+http-server -p 8000
+```
+
+
+####TODO THIS PART DOESN'T WORK ANYMORE
+
+```
+cd grazy
 
 http-server -p 8000
 ```
 
-Now open the browser (we only support latest Chrome and Firefox) and go to [http://localhost:8000/stodev/home.html](http://localhost:8000/stodev/home.html), some uninteresting test page should appear. Admittely , it was not worth the effort, but we must start from somewhere...
+Now open the browser (we only support latest Chrome and Firefox) and go to [http://localhost:8000/mods/grazydev/home.html](http://localhost:8000/mods/grazydev/home.html), some uninteresting test page should appear. Admittely , it was not worth the effort, but we must start from somewhere...
 

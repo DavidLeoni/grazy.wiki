@@ -1,4 +1,4 @@
-User interface is handled by _Stovis_ module.
+User interface is handled by `GrazyViz` module.
 
 
 
