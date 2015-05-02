@@ -70,3 +70,9 @@ Gralang tests:
 [http://localhost:8000/mods/grazydev/webapp/gralang-tests.html](http://localhost:8000/mods/grazydev/webapp/gralang-tests.html)
 
 Admittely , it was not worth the effort, but we must start from somewhere...
+
+#### Documenting
+Documentation for developers is on the wiki. Usually we download wiki repo and then work on it locally with <a href="pad.haroopress.com/
+" target="_blank">Haroopad</a>
+
+Documentation for user stays in the repository in the <a href="../../blob/master/docs" target="_blank"> docs </a> folder.
