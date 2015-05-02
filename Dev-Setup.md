@@ -28,12 +28,15 @@ Time to see if something is working!
 cd grazy
 ```
 
-Some magic command that might acutally compile something:
+Some magic command that might actually compile something:
+
+To populate node_modules folder with dependencies indicated in [package.json](../blob/master/package.json) file:
+
 ```
 npm install
 ```
 
-Compile to `js` folder (will use the [tsconfig.json](../../blob/master/tsconfig.json) file:
+Compile to `js` folder according to [tsconfig.json](../blob/master/tsconfig.json) file:
 
 ```
 tsc
@@ -75,4 +78,4 @@ Admittely , it was not worth the effort, but we must start from somewhere...
 Documentation for developers is on the wiki. Usually we download wiki repo and then work on it locally with <a href="pad.haroopress.com/
 " target="_blank">Haroopad</a>
 
-Documentation for user stays in the repository in the <a href="../../blob/master/docs" target="_blank"> docs </a> folder.
+Documentation for user stays in the repository in the <a href="../blob/master/docs" target="_blank"> docs </a> folder.
