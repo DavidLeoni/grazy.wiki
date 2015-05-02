@@ -2,9 +2,12 @@ We list here exactly all the program versions we used so to minimize versioning 
 
 ### Development environment
 
-Todo 
+#### TODO THIS PART NEEDS REVIEWING
 
-- Install _http-server_ module globally in Node:
+
+- install atom-typescript
+- install Firefox and Firebug
+- Install `http-server` module globally in Node:
 
     ```
     npm install -g http-server
@@ -31,6 +34,7 @@ npm install
 ```
 
 Compile to `js` folder (will use the [tsconfig.json](../../blob/master/tsconfig.json) file:
+
 ```
 tsc
 ```
@@ -54,5 +58,15 @@ cd grazy
 http-server -p 8000
 ```
 
-Now open the browser (we only support latest Chrome and Firefox) and go to [http://localhost:8000/mods/grazydev/home.html](http://localhost:8000/mods/grazydev/home.html), some uninteresting test page should appear. Admittely , it was not worth the effort, but we must start from somewhere...
+Now open the browser (we only support latest Chrome and Firefox) and go to one of the following pages:
 
+
+GrazyDev layouts:
+
+[http://localhost:8000/mods/grazydev/webapp/home.html](http://localhost:8000/mods/grazydev/webapp/home.html)
+
+Gralang tests:
+
+[http://localhost:8000/mods/grazydev/webapp/gralang-tests.html](http://localhost:8000/mods/grazydev/webapp/gralang-tests.html)
+
+Admittely , it was not worth the effort, but we must start from somewhere...

@@ -17,4 +17,3 @@ Previosuly we used [D3.js](d3js.org), a javascript infoviz library based on SVG.
 
 We develop in <a href="https://atom.io/packages/atom-typescript" target="_blank">Atom Typescript</a> and build with <a href="https://github.com/TypeStrong/grunt-ts">GruntTS</a>
 Previously we tried developing in Eclipse with the couple of TS plugins available.
-
