@@ -3,5 +3,4 @@ __Grazy - Developers__
   * [[Architecture]]
   * [[Dev Setup]]
   * [[User Interface]]
-  * [[Documenting]]
   * [[Random Notes]]
