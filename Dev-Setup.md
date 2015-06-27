@@ -2,7 +2,6 @@ We list here exactly all the program versions we used so to minimize versioning 
 
 ### Development environment
 
-#### TODO THIS PART NEEDS REVIEWING
 
 - install <a href="https://nodejs.org/download/" target="_blank">node.js</a> version >= 0.12.4
 
@@ -55,9 +54,6 @@ Run the webserver:
 ```
 http-server -p 8000
 ```
-
-
-####TODO THIS PART DOESN'T WORK ANYMORE
 
 ```
 cd grazy
